@@ -1,10 +1,10 @@
 # Desperado
 
-chess training and game review web app.
+Chess training and game review web app.
 
 normal chess engines just show you a bunch of numbers like -3.4 and leave you guessing why your move was bad. also most bots online either play like a 3000 rated computer or randomly blunder a queen on move 6 to pretend they're low rated. we made this project so you can actually play against bots that feel like real players, review your games properly without paying for a subscription, and practice openings and puzzles in one place.
 
-### what we built
+### What we built
 
 - play against our custom ai bot (casual, tactical, and full strength modes) with different time controls or unlimited time
 - play against grandmaster styles (Mikhail Tal, Bobby Fischer, Magnus Carlsen, and Hikaru Nakamura) using our trained FiLM resnet model (`chess_film_final`) mixed with their real opening books and stockfish 17
